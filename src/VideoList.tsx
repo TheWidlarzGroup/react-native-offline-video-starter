@@ -79,7 +79,7 @@ const videos: VideoItemType[] = [
   },
 ];
 
-const API_KEY = '<API_KEY>'; // Replace with your actual API key, which you can obtain at https://sdk.thewidlarzgroup.com/
+const API_KEY = '<API_KEY>'; // Replace with your API key. To get one, contact us: https://sdk.thewidlarzgroup.com/contact
 
 const HeaderSection = () => {
   return (
